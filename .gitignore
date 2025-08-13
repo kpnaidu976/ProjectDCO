@@ -1,0 +1,17 @@
+# Ignore APK files
+*.apk
+
+# Ignore Jar files
+*.jar
+
+# Ignore build and target folders
+target/
+build/
+
+# Ignore Eclipse project settings
+.classpath
+.project
+.settings/
+
+# Ignore log files
+*.log
